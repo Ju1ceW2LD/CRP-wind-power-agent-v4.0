@@ -1,0 +1,66 @@
+{
+    "price_factors": {
+        "weather": {
+            "high_wind": {
+                "condition": "平均风速 > 12 m/s",
+                "price_trend": "价格下降",
+                "reason": "高风速导致发电量增加，供给充足",
+                "strategy": "建议提前签订中长期合同，锁定价格"
+            },
+            "low_wind": {
+                "condition": "平均风速 < 5 m/s",
+                "price_trend": "价格上升",
+                "reason": "低风速导致发电量减少，供给不足",
+                "strategy": "建议参与现货市场，获取高价收益"
+            }
+        },
+        "load": {
+            "high_load": {
+                "condition": "负荷 > 85%",
+                "price_trend": "价格上升",
+                "strategy": "增加出力，参与现货市场"
+            },
+            "low_load": {
+                "condition": "负荷 < 50%",
+                "price_trend": "价格下降",
+                "strategy": "适当降低出力，进行设备检修"
+            }
+        },
+        "seasonal": {
+            "summer": {
+                "characteristics": "用电高峰，但风力资源相对较少",
+                "price_trend": "价格较高",
+                "strategy": "加强设备维护，确保高峰期可用率"
+            },
+            "winter": {
+                "characteristics": "风力资源丰富，但部分地区用电需求较低",
+                "price_trend": "价格波动较大",
+                "strategy": "关注跨省跨区交易机会"
+            }
+        }
+    },
+    "trading_strategies": {
+        "long_term": {
+            "description": "中长期交易策略，签订年度、月度电力交易合同",
+            "principles": ["锁定基础收益", "降低市场风险"]
+        },
+        "spot_market": {
+            "description": "现货市场交易策略，根据实时电价调整出力",
+            "principles": ["参与辅助服务市场", "利用价格波动套利"]
+        },
+        "green_power": {
+            "description": "绿色电力交易策略，通过绿证交易体现环境价值",
+            "benefits": ["获得绿色电力溢价", "提升企业形象"]
+        }
+    },
+    "risk_management": {
+        "price_risk": {
+            "description": "电价波动风险",
+            "mitigation": ["采用中长期合同锁定价格", "参与金融衍生品市场对冲"]
+        },
+        "generation_risk": {
+            "description": "发电量不确定性风险",
+            "mitigation": ["提高天气预报精度", "加强设备维护提高可用率"]
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "api": {
+        "deepseek": {
+            "base_url": "https://api.deepseek.com/v1",
+            "api_key": "sk-3895f053c96b4fac8bac7e504dbe4a99",
+            "model": "deepseek-chat",
+            "timeout": 30,
+            "max_retries": 3
+        },
+        "qwen": {
+            "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+            "api_key": "sk-ws-H.EDRLPII.Wtp8.MEUCIGl9zzVEFJnHRkFy6QL14MhR5lR0Z9WBbLYFMnImnt_rAiEA2e0Y87esWwHhi7lfnhBJW01p7jav1LuRdhvoJrWqhz8",
+            "model": "qwen-plus",
+            "timeout": 30
+        }
+    },
+    "app": {
+        "title": "润包风电综合智能体系统",
+        "version": "2.0.0"
+    },
+    "compute": {
+        "default_mode": "local",
+        "default_model": "deepseek",
+        "enable_deepseek": true,
+        "enable_qwen": true,
+        "local_rules_priority": true
+    }
+}
